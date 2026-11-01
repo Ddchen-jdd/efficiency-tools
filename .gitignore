@@ -30,3 +30,7 @@ coverage/
 *.log
 Thumbs.db
 .DS_Store
+
+# Browser test output
+frontend/test-results/
+frontend/playwright-report/
